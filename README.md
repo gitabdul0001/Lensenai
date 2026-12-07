@@ -18,6 +18,14 @@ Try it — no building needed. Get the app from the public download page:
 
 Or build from source — see [How to run](#how-to-run) below.
 
+## Screenshots
+
+Real runs on Android — photograph, identify, learn:
+
+| | | |
+|---|---|---|
+| <img src="screenshots/1-discover-cat.jpg" width="220" alt="Photograph a cat and tap Identify this"> | <img src="screenshots/2-card-cat.jpg" width="220" alt="Orange Tabby Cat knowledge card with wow fact and key facts"> | <img src="screenshots/3-card-transformer.jpg" width="220" alt="Power Transformer knowledge card"> |
+
 ## Features
 
 - **Identify from a photo** — take a photo with the camera (Android) or pick

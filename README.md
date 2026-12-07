@@ -5,6 +5,18 @@ built for the KotlinConf Kotlin Multiplatform Contest. Photograph anything —
 a plant, a machine, a monument, a gadget — and Lensenai identifies it, looks
 up live facts from the web, and quizzes you on it.
 
+## Download
+
+Grab the latest build from the
+[Releases page](https://github.com/gitabdul0001/Lensenai/releases):
+
+- **Android** — `androidApp-debug.apk`: install on your phone (allow install
+  from unknown sources), then add your API keys in Settings.
+- **Desktop** — `Lensenai-1.0.0.jar`: run with
+  `java -jar Lensenai-1.0.0.jar` (needs JDK 17).
+
+Or build from source — see [How to run](#how-to-run) below.
+
 ## Features
 
 - **Identify from a photo** — take a photo with the camera (Android) or pick

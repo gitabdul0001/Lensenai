@@ -7,8 +7,9 @@ up live facts from the web, and quizzes you on it.
 
 ## Download
 
-Grab the latest build from the
-[Releases page](https://github.com/gitabdul0001/Lensenai/releases):
+Try it — no building needed. Get the app from the public download page:
+
+**[gitabdul0001.github.io/Lensenai](https://gitabdul0001.github.io/Lensenai/)**
 
 - **Android** — `androidApp-debug.apk`: install on your phone (allow install
   from unknown sources), then add your API keys in Settings.

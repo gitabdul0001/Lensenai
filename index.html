@@ -3,30 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lensenai — Point your camera at anything and learn everything about it</title>
+<title>Lensenai — demo</title>
 <style>
-  body { font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 0 auto; padding: 48px 20px; color: #1a1a1a; line-height: 1.6; }
-  h1 { font-size: 2em; margin-bottom: 0.2em; }
-  .tagline { font-size: 1.2em; color: #555; margin-top: 0; }
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 560px; margin: 0 auto; padding: 40px 20px 64px; color: #1a1a1a; line-height: 1.6; }
+  h1 { font-size: 2em; margin-bottom: 0; }
+  .tagline { font-size: 1.15em; color: #555; margin-top: 4px; }
+  .step { margin: 36px 0; }
+  .step h2 { font-size: 1.25em; margin-bottom: 4px; }
+  .step p { margin-top: 0; color: #444; }
+  .step img { width: 100%; max-width: 300px; border-radius: 12px; border: 1px solid #ddd; display: block; }
   .btn { display: inline-block; background: #0e7490; color: #fff; text-decoration: none; padding: 14px 28px; border-radius: 8px; font-weight: 600; margin: 8px 8px 8px 0; }
   .btn.secondary { background: #fff; color: #0e7490; border: 2px solid #0e7490; }
   .note { background: #f0f9ff; border-left: 4px solid #0e7490; padding: 12px 16px; margin: 24px 0; }
   code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
-  footer { margin-top: 40px; color: #777; font-size: 0.9em; }
+  footer { margin-top: 48px; color: #777; font-size: 0.9em; }
 </style>
 </head>
 <body>
   <h1>Lensenai</h1>
   <p class="tagline">Point your camera at anything and learn everything about it.</p>
-  <p>Photograph a plant, a machine, a monument, a gadget — Lensenai identifies it,
-  looks up live facts from the web, lays the knowledge over the photo itself as
-  tappable hotspots, and quizzes you on it.</p>
+  <p>A photo walkthrough of the app running on Android — how it works, in four steps.</p>
 
-  <h2>Download</h2>
+  <div class="step">
+    <h2>1. Photograph anything</h2>
+    <p>Take a photo with the camera or pick one from the gallery.</p>
+    <img src="1-discover-cat.jpg" alt="Photograph a cat, tap Identify this">
+  </div>
+
+  <div class="step">
+    <h2>2. It identifies it</h2>
+    <p>AI names the subject and builds a knowledge card — key facts, history, and a wow fact.</p>
+    <img src="2-card-cat.jpg" alt="Orange Tabby Cat knowledge card">
+  </div>
+
+  <div class="step">
+    <h2>3. Machines too</h2>
+    <p>A power transformer at a substation — identified, with its parts and how it works.</p>
+    <img src="3-card-transformer.jpg" alt="Power Transformer knowledge card">
+  </div>
+
+  <div class="step">
+    <h2>4. Live facts, then a quiz</h2>
+    <p>Fresh facts from the web, with sources — then a 5-question quiz on what you just learned. Everything is saved to History.</p>
+    <img src="4-from-the-web.jpg" alt="Live facts from the web and the quiz button">
+  </div>
+
+  <h2>Try it</h2>
   <a class="btn" href="androidApp-debug.apk">Download for Android (.apk)</a>
   <a class="btn secondary" href="Lensenai-1.0.0.jar">Download for Desktop (.jar)</a>
-
-  <p><img src="2-card-cat.jpg" alt="Lensenai identifying an orange tabby cat" style="max-width: 280px; border-radius: 12px; border: 1px solid #ddd;"></p>
 
   <div class="note">
     <strong>To use it:</strong> install the app, open Settings, and paste your
@@ -34,15 +58,6 @@
     (optional). Keys stay on your own device — they are never uploaded anywhere.
     Desktop needs JDK 17: run <code>java -jar Lensenai-1.0.0.jar</code>.
   </div>
-
-  <h2>What it does</h2>
-  <ul>
-    <li><strong>Identify from a photo</strong> — camera or gallery on Android, file picker on desktop.</li>
-    <li><strong>Tappable hotspots on the photo</strong> — numbered dots; tap one for a live fact about that exact part.</li>
-    <li><strong>Knowledge card</strong> — key facts, how it works, history, fun facts, and a "Wow!" fact.</li>
-    <li><strong>Quiz mode</strong> — 5 questions, score, explanations, daily streak.</li>
-    <li><strong>History</strong> — every discovery saved on-device, reopenable offline.</li>
-  </ul>
 
   <footer>
     Built with Kotlin Multiplatform + Compose Multiplatform for the

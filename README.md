@@ -22,9 +22,10 @@ Or build from source — see [How to run](#how-to-run) below.
 
 Real runs on Android — photograph, identify, learn:
 
-| | | |
-|---|---|---|
-| <img src="screenshots/1-discover-cat.jpg" width="220" alt="Photograph a cat and tap Identify this"> | <img src="screenshots/2-card-cat.jpg" width="220" alt="Orange Tabby Cat knowledge card with wow fact and key facts"> | <img src="screenshots/3-card-transformer.jpg" width="220" alt="Power Transformer knowledge card"> |
+| | |
+|---|---|
+| <img src="screenshots/1-discover-cat.jpg" width="220" alt="Photograph a cat and tap Identify this"> | <img src="screenshots/2-card-cat.jpg" width="220" alt="Orange Tabby Cat knowledge card with wow fact and key facts"> |
+| <img src="screenshots/3-card-transformer.jpg" width="220" alt="Power Transformer knowledge card"> | <img src="screenshots/4-from-the-web.jpg" width="220" alt="Live facts from the web with sources and the quiz button"> |
 
 ## Features
 
